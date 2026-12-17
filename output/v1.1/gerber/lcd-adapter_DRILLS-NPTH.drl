@@ -1,0 +1,22 @@
+M48
+; #@! TF.GenerationSoftware,LibrePCB,LibrePCB,2.1.1
+; #@! TF.CreationDate,2026-12-17T11:12:09
+; #@! TF.ProjectId,lcd-adapter,c5a890b0-db70-4198-b994-9fde152abd1b,v1.1
+; #@! TF.Part,Single
+; #@! TF.SameCoordinates
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+METRIC,TZ
+; #@! TA.AperFunction,MechanicalDrill
+T1C2.7
+%
+G90
+G05
+M71
+T1
+X63.5Y93.98
+X2.54Y93.98
+X2.54Y2.54
+X63.5Y2.54
+T0
+M30

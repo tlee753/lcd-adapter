@@ -1,0 +1,19 @@
+Qty,Designators,Description,Manufacturer,MPN,Digi-Key PN,Footprint,Board side,Notes
+1,J3,"Socket strip, 1x20, 2.54 mm, long 10 mm tails (stacking / extension)",Samtec,SSQ-120-03-T-S,SAM1206-20-ND,Pin header 1x20 d1.0 mm,Top (screen side),Screen SPI-side row; tails pass through to the bottom (trim as needed)
+1,J4,"Socket strip, 1x20, 2.54 mm, long 10 mm tails (stacking / extension)",Samtec,SSQ-120-03-T-S,SAM1206-20-ND,Pin header 1x20 d1.0 mm,Top (screen side),Screen 8-bit-side row; mechanical only
+2,"J1, J2","Socket strip, 1x15, 2.54 mm, long 10 mm tails (stacking / extension)",Samtec,SSQ-115-03-T-S,SAM1206-15-ND,Pin header 1x15 d1.0 mm,Bottom (Nano side),Arduino Nano rows; tails stick up toward the screen: trim them
+2,"J6, J7","SMA jack, female, 50 ohm, straight PCB mount, through hole",Amphenol RF,132134,ACX1230-ND,"SMA vertical THT (1.5 mm center, 4x 1.7 mm posts)",Bottom,J6 = UART TX (1.8 V); J7 = UART RX (1.8 V)
+2,"U2, U3","Level translator, 1-bit, dual supply 1.65-5.5 V",Texas Instruments,SN74LVC1T45DBVR,296-16843-1-ND,SOT-23-6 (DBV),Bottom,U2 = TX 5 V -> 1.8 V; U3 = RX 1.8 V -> 5 V
+1,U1,"LDO regulator, 1.8 V fixed, 600 mA",Diodes Incorporated,AP2112K-1.8TRG1,AP2112K-1.8TRG1DICT-ND,SOT-23-5,Bottom,Supplies the 1.8 V side of U2/U3
+1,R1,"Resistor, 33 ohm, 1%, 1/8 W, 0805",Yageo,RC0805FR-0733RL,311-33.0CRCT-ND,0805 (2012 metric),Bottom,Series resistor on the TX coax line
+1,R2,"Resistor, 10 kohm, 1%, 1/8 W, 0805",Yageo,RC0805FR-0710KL,311-10.0KCRCT-ND,0805 (2012 metric),Bottom,Pull-up on RX so it idles high with no cable
+2,"C1, C2","Capacitor, 1 uF, 50 V, X7R, 0805",Samsung Electro-Mechanics,CL21B105KBFNNNE,1276-1029-1-ND,0805 (2012 metric),Bottom,LDO input / output
+2,"C3, C4","Capacitor, 100 nF, 50 V, X7R, 0805",Samsung Electro-Mechanics,CL21B104KBCNNNC,1276-1003-1-ND,0805 (2012 metric),Bottom,Decoupling at U2 (5 V / 1.8 V)
+1,JP1,"Pin header, 1x02, 2.54 mm, vertical",Sullins Connector Solutions,PRPC002SAAN-RC,S1011EC-02-ND,Pin header 1x02 d1.0 mm,Bottom,In series with Nano D0/RX; remove the shunt to upload sketches over USB
+1,(JP1 shunt),"Shunt (jumper), 1x02, 2.54 mm",Sullins Connector Solutions,QPC02SXGN-RC,S9337-ND,,,Goes on JP1
+1,J5,"Terminal block, 2 pos, side entry, 5.0 mm pitch",On Shore Technology,ED500/2DS,ED1623-ND,"2x 1.3 mm holes, 5.0 mm pitch",Bottom,5V input; wire entry faces the J4 (screen 8-bit row) end
+1,F1,"PTC resettable fuse, 0.5 A hold / 1.0 A trip, 6 V",Littelfuse,1206L050YR,F2112CT-ND,1206 (3216 metric),Bottom,
+1,D1,"Schottky diode, 20 V 1 A",Vishay General Semiconductor,1N5817-E3/54,1N5817-E3/54GICT-ND,"DO-41 axial, 7.62 mm pitch",Bottom,Cathode band toward +5V (marked); onsemi's 1N5817 is obsolete
+1,(off board),"Arduino Nano (ATmega328P, 5 V)",Arduino,A000005,1050-1001-ND,,Bottom (plugs in upside down),"Verify pinout matches bottom silkscreen (D12/D13 at USB end)"
+1,(off board),"3.5in 480x320 TFT breakout, HX8357D",Adafruit,2050,1528-1470-ND,,Top (plugs in),IM2 is tied to 3Vo on the adapter (SPI mode); no jumper needed
+4,(optional),"M2.5 screws + standoffs",Any,,,2.7 mm holes,,Screen corner mounting holes
